@@ -11,7 +11,7 @@ Para la manipulación del código ingresado por el usuario, el algoritmo impleme
 * *Todos los datos obtenidos en code parser, son manipulados por el administrador de memoria expuesto más adelante.
 * Si el dato es de tipo `int` o `long` y se ingresa cualquier cosa que no sea una referencia o una variable o un número entero específicamente, el código terminará y mostrará un error en el Log.
 * De otro modo, si el dato es de tipo `float `o `double`, el dato que se almacena tendrá coma flotante. Se aceptan números enteros en la declaración, sin embargo, se almacenará como de punto flotante.
-* Un dato de tipo `char` es un dato único en C!, pues no es una variable numérica, ni una referencia, es un caracter. El dato requiere comillas simples (') alrededor del caracter (`'a'`, por ejemplo).
+* Un dato de tipo `char` es un dato único en C!, pues no es una variable numérica, ni una referencia, es un caracter. El dato requiere comillas simples (`'`) alrededor del caracter (`'a'`, por ejemplo).
 * Los struct son meramente referencias a bloques de código con instrucciones dentro.
 
 
@@ -24,3 +24,5 @@ Para la reserva de memoria se realiza un `malloc` de 10 * 2^20 bits o 10 MB y di
 * _Available Memory_ almacena 131 072 nodos vacíos con memoria disponible para utilizar.
 * _Memory List_ almacena la memoria que está en uso. En esta memoria se almacenan nodos con el nombre de las variables, el valor como un puntero de tipo void, el tipo de variable que se está manipulando y el nombre de la clase a la que pertenece.
 
+> Al guardar un dato nuevo, se ingresa el nombre de la variable, la clase a la que pertenece y el valor se recibe como un puntero vacío.
+> Para almacenar el dato, previamente se realiza un casting hacia `void*` de la siguiente manera: `void* temp = (void*) new int( intVal );` cuando `intVal` es una variable de tipo `int` que almacena temporalmente el valor ingresado por el usuario. 
