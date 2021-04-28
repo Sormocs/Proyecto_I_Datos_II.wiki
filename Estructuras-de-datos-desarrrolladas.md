@@ -17,4 +17,4 @@ La lista en cuestión permite lo siguiente:
 ## Memory List
 Esta estructura es una lista doblemente enlazada con cabeza y cola que hereda de la clase AvaiList. Es usada para almacenar la memoria que se encuentre utilizada durante la ejecución del código.
 Esta estructura incluye, además de las que incluye AvaiList, las siguientes: 
-1. 
+1. orita edito esto xdxd
