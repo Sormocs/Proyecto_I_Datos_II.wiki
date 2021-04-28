@@ -7,6 +7,7 @@ El lenguaje C! posee los tipos de datos:
 * float
 * double
 * struct (datos primitivos, no soporta anidación)
+
 Permite solamente un "scope" mediante {}, para deliitar la visibilidad de las variables que se encuentren dentro de los {}. Una de fuera se puede acceder, pero acceder desde afuera una de adentro no es posible.
 
 Respecto a la memoria, se maneja desde un servidor aparte, que se conectaría con el IDE (el cuál funcionaría como cliente), por medio de los sockets y este realiza un único malloc de la memoria total y luego escucha peticiones y se comunica con el IDE por medio de un objeto JSON y en este se realizan todos los procesos relacionados al manejo de la memoria. Se lleva conteo de referencias y cuando una variable no es referenciada, se elimina en el garbage collector.
