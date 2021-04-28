@@ -5,7 +5,7 @@ Una de estas es la de la clase Code TxT, esta lista se encara de guardar todos l
 
 
 ***
-## AvaiList
+## [AvaiList](https://github.com/Sormocs/Proyecto_I_Datos_II/blob/main/Server/MemoryList.h)
 La estructura anterior es una lista doblemente enlazada con cabeza y cola que es usada para almacenar los 10 megas de memoria que se utilizarán durante la ejecución del código escrito en el IDE AtomiC!.
 La lista en cuestión permite lo siguiente:
 1. Solicitar el primer nodo y desenlazarlo de la lista con el fin de liberar su memoria o utilizar la memoria en otro fin.
@@ -14,7 +14,7 @@ La lista en cuestión permite lo siguiente:
 
 
 ***
-## Memory List
+## [Memory List](https://github.com/Sormocs/Proyecto_I_Datos_II/blob/main/Server/MemoryList.h)
 Esta estructura es una lista doblemente enlazada con cabeza y cola que hereda de la clase AvaiList. Es usada para almacenar la memoria que se encuentre utilizada durante la ejecución del código.
 Esta estructura incluye, además de las que incluye AvaiList, las siguientes: 
 1. orita edito esto xdxd
