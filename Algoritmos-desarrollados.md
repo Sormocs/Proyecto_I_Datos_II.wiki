@@ -9,10 +9,10 @@ La interfaz, como ya se indició, se mantiene abierta mediante un ciclo while. E
 ## Parseo de código e intérprete.
 Para la manipulación del código ingresado por el usuario, el algoritmo implementado busca principalmente las palabras clave: `int`, `long`, `float`, `double`, `char` o `struct`. Una vez encontrado, el texto que procede, corresponderá al nombre de la variable. Al lado contrario de la igualdad (`=`) se encuentran los datos. 
 * *Todos los datos obtenidos en code parser, son manipulados por el administrador de memoria expuesto más adelante.
-> Si el dato es de tipo `int` o `long` y se ingresa cualquier cosa que no sea una referencia o una variable o un número entero específicamente, el código terminará y mostrará un error en el Log.
-> De otro modo, si el dato es de tipo `float `o `double`, el dato que se almacena tendrá coma flotante. Se aceptan números enteros en la declaración, sin embargo, se almacenará como de punto flotante.
-> Un dato de tipo `char` es un dato único en C!, pues no es una variable numérica, ni una referencia, es un caracter. El dato requiere comillas simples (') alrededor del caracter (`'a'`, por ejemplo).
-> Los struct son meramente referencias a bloques de código con instrucciones dentro.
+* Si el dato es de tipo `int` o `long` y se ingresa cualquier cosa que no sea una referencia o una variable o un número entero específicamente, el código terminará y mostrará un error en el Log.
+* De otro modo, si el dato es de tipo `float `o `double`, el dato que se almacena tendrá coma flotante. Se aceptan números enteros en la declaración, sin embargo, se almacenará como de punto flotante.
+* Un dato de tipo `char` es un dato único en C!, pues no es una variable numérica, ni una referencia, es un caracter. El dato requiere comillas simples (') alrededor del caracter (`'a'`, por ejemplo).
+* Los struct son meramente referencias a bloques de código con instrucciones dentro.
 
 
 ***
