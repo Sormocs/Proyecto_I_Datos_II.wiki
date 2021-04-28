@@ -1,4 +1,4 @@
-##Interfaz y Sockets
+## Interfaz y Sockets
 
 En el programa se hace uso de SFML para la creación de la interfaz, la cual se debe ejecutar mediante un thread para que de esta manera funcione también la conexión con sockets con el servidor, ya que ambos requieren de un ciclo while que mantiene su ejecución hasta que se detenga el programa. Para hacer esto posible se emplea la biblioteca thread, para así ejecutar a la vez el servidor y la interfaz.
 
