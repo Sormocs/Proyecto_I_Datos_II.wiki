@@ -1,3 +1,5 @@
+##Interfaz y Sockets
+
 En el programa se hace uso de SFML para la creación de la interfaz, la cual se debe ejecutar mediante un thread para que de esta manera funcione también la conexión con sockets con el servidor, ya que ambos requieren de un ciclo while que mantiene su ejecución hasta que se detenga el programa. Para hacer esto posible se emplea la biblioteca thread, para así ejecutar a la vez el servidor y la interfaz.
 
 El IDE actua como el cliente, por lo que para que este permita que el programa se siga corriendo, debe poder establecer conexión con el servidor, si este no se está ejecutando, el cliente termina su ejecución con un exit code 1. Si logra establecer la conexión, se inicia un ciclo while que se mantiene a la espera de cualquier mensaje que reciba proveniente del servidor, ya sean instrucciones, objetos de tipo JSON o errores notificados por el servidor, y se comunica con la interfaz para que realice algún proceso según sea el caso.
