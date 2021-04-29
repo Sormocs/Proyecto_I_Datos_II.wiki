@@ -17,4 +17,6 @@ La lista en cuestión permite lo siguiente:
 ## [Memory List](https://github.com/Sormocs/Proyecto_I_Datos_II/blob/main/Server/MemoryList.h)
 Esta estructura es una lista doblemente enlazada con cabeza y cola que hereda de la clase AvaiList. Es usada para almacenar la memoria que se encuentre utilizada durante la ejecución del código.
 Esta estructura incluye, además de las que incluye AvaiList, las siguientes: 
-1. orita edito esto xdxd
+1. Cambiar el valor de un nodo buscado por su nombre.
+2. Obtener un nodo mediante referencia o mediante llamada normal.
+3. Obtener el tamaño de la lista.
