@@ -4,4 +4,4 @@ Contenidos:
 * [Descripción de las estructuras de datos desarrolladas.](https://github.com/Sormocs/Proyecto_I_Datos_II/wiki/Algoritmos-desarrollados) 
 * [Descripción detallada de los algoritmos desarrollados.](https://github.com/Sormocs/Proyecto_I_Datos_II/wiki/Algoritmos-desarrollados)
 * [Doxygen Documentation](https://raw.githack.com/Sormocs/Proyecto_I_Datos_II/main/DoxygenDoc/html/index.html)
-* [Jira Software](https://sergiomb04.atlassian.net/browse/PLSD2)
+* [Jira Software](https://sergiomb04.atlassian.net/browse/PLSD2#)
